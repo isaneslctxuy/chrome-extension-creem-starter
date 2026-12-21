@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "MyUtility — Fast 1-Click Browser Tool",
+  "short_name": "MyUtility",
+  "version": "1.0.0",
+  "description": "100% local, privacy-first browser utility using minimal activeTab permissions for fast store approval.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MyUtility"
+  }
+}
