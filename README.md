@@ -23,9 +23,9 @@ Ship and monetize **Chrome Web Store** & **Microsoft Edge Add-ons** Manifest V3 
 
 All three shipped to Chrome Web Store & Microsoft Edge Add-ons using this exact minimal-permission MV3 + Creem stack:
 
-- **[ChatClean](https://chromewebstore.google.com/detail/nipenhdglocaieafhmhimncndmbhlaia)** — Export ChatGPT, Claude & Gemini chats to clean Markdown, Print-Ready PDF & Word (.doc) 100% locally.
-- **[TableSnap](https://chromewebstore.google.com/detail/aodacjoaphikdmnlgicfbmkojgpjbkmg)** — 1-click export any HTML table or ARIA data grid to CSV, Markdown, Excel & JSON (`activeTab` only).
-- **TubeScript** — Export YouTube transcripts & subtitles to TXT, SRT, VTT, timestamped Markdown & AI summary prompts.
+- **[ChatClean](https://chromewebstore.google.com/detail/aodacjoaphikdmnlgicfbmkojgpjbkmg)** — Export ChatGPT, Claude & Gemini chats to clean Markdown, Print-Ready PDF & Word (.doc) 100% locally.
+- **[TubeScript](https://chromewebstore.google.com/detail/ebbccgecgmpmknjiliimhjaoehaghefo)** — Export YouTube transcripts & subtitles to TXT, SRT, VTT, timestamped Markdown & AI summary prompts.
+- **TableSnap (Microsoft Edge Add-ons)** — 1-click export any HTML table or ARIA data grid to CSV, Markdown, Excel & JSON (`activeTab` only).
 
 ---
 
